@@ -17,8 +17,7 @@ Descritivo: Crie um código que calcule a área de um círculo (πr²)
 
 //A variavel que armazena o valor do raio do circulo.
 $raio = 5;
-$string = "abcd";
-$bool = False;
+
 //A variavel que armazena o valor da constante π.
 $pi = 3.14;
 

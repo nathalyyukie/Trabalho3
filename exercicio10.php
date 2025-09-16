@@ -13,7 +13,7 @@ Componentes:
  25181985-2 - Nathaly Yukie Otofuji Honda
  25181898-2 - Pedro Paulo Rodrigues Mardegam
 Data: 16 de Setembro de 2025
-Descritivo: Escreva um script que converta minutos em horas e  
+Descritivo: Escreva um script que converta minutos em horas e minutos.
 *******************************************************************************/
 
 

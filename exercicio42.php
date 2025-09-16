@@ -19,7 +19,7 @@ Descritivo: Crie uma expressão ternária que retorne "Par" ou "Ímpar" baseado 
 
 $numero = 7;
 
-// Expressão ternária para verificar paridade
+// Expressão ternária para verificar se é par ou impar
 $resultado = ($numero % 2 == 0) ? "Par" : "Ímpar";
 
 echo "O número $numero é $resultado.";

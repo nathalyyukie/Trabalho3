@@ -23,7 +23,7 @@ $senha = 1234;
 //Verifica se senha é igual a null, se está correta ou incorreta. E diz algo na tela dependendo do resultado.
 if ($senha == null) {
 
-    echo "Não é possivel contabilizar uma senha vazia!";
+    echo "Não é possivel verificar uma senha vazia!";
 
 } elseif ($senha === 1234) {
     
